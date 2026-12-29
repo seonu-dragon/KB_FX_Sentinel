@@ -195,7 +195,7 @@ temp/KB/
 
 | 엔드포인트 | 용도 | 없을 때 |
 |-----------|------|---------|
-| `POST /advisor` | **호출하지 않음** — `AI_EXTERNAL_CALL_ENABLED=false` 로 차단 | 해당 없음(행내 생성이 기본) |
+| `POST /advisor` | **없앰** (2026-12-29) — 워커가 410 을 돌려줌 | 해당 없음(행내 생성이 기본) |
 | `GET /rates` | 당일 참고시세 (opt-in 버튼) — **고객정보 미전송**(GET, 본문 없음) | 기준일 스냅샷 유지 |
 
 배포 주소: `https://fx-sentinel.planbesides.workers.dev`
